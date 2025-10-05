@@ -1,0 +1,48 @@
+# --- OS noise ---
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# --- Python bytecode & caches ---
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.pyre/
+.nox/
+.tox/
+.cache/
+
+# --- Virtual environments ---
+venv/
+.venv/
+ENV/
+env/
+# 일부 환경에서 프로젝트 루트에 생기는 파일(윈도우)
+pyvenv.cfg
+
+# --- Packaging / build artifacts ---
+build/
+dist/
+.eggs/
+*.egg-info/
+pip-wheel-metadata/
+
+# --- Logs ---
+*.log
+
+# --- Editors/IDE ---
+.vscode/
+.idea/
+*.code-workspace
+# (VS Code 설정을 커밋하고 싶다면 위 두 줄을 주석 처리 후
+# 아래 예외를 해제하세요)
+# !.vscode/launch.json
+# !.vscode/settings.json
+
+# --- Keep assignment outputs (explicitly keep) ---
+!images/
+!images/**
+!request/
+!request/**
